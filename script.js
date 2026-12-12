@@ -8,8 +8,8 @@ const copy = {
         navProjects: 'Projects',
         navSkills: 'Skills',
         eyebrow: 'JUNIOR FULL-STACK WEB DEVELOPER',
-        aboutTitle: 'I like making<br>the useful feel <em>simple.</em>',
-        aboutCopy: 'I’m Laila Hayati, a Junior Full-Stack Web Developer and Informatics Engineering graduate from the State Polytechnic of Banjarmasin. I’ve worked on web applications for bookings, inventory monitoring, and decision support — building responsive interfaces, application logic, and database integrations.',
+        aboutTitle: 'Hi, I’m <em>Laila Hayati</em>',
+        aboutCopy: 'Junior Full-Stack Web Developer and Informatics Engineering graduate from the State Polytechnic of Banjarmasin. Experienced in building web applications for booking systems, inventory monitoring, and decision support, covering responsive interfaces, application logic, and database integration.',
         location: 'Based in Banjarmasin, Indonesia',
         available: 'Available for opportunities',
         aboutAside: 'Thoughtful details.<br>Useful outcomes.<br>Code that holds up.',
@@ -27,8 +27,6 @@ const copy = {
         selectedWork: 'SELECTED WORK',
         projectsTitle: 'A few things<br>made <em>with care.</em>',
         projectsIntro: 'Practical systems shaped around real workflows, from reservations to inventory and decision support.',
-        sewaType: 'BOOKING & RENTAL MANAGEMENT',
-        sewaDesc: 'Studio bookings and photography equipment rentals, brought together in one practical management system.',
         rasType: 'DECISION SUPPORT & MONITORING',
         rasDesc: 'A decision support and beneficiary monitoring system, developed as a collaborative academic project.',
         atmType: 'INVENTORY MONITORING',
@@ -54,8 +52,8 @@ const copy = {
         navProjects: 'Proyek',
         navSkills: 'Keahlian',
         eyebrow: 'JUNIOR FULL-STACK WEB DEVELOPER',
-        aboutTitle: 'Saya suka membuat<br>hal yang berguna terasa <em>sederhana.</em>',
-        aboutCopy: 'Saya Laila Hayati, Junior Full-Stack Web Developer lulusan Teknik Informatika dari Politeknik Negeri Banjarmasin. Saya pernah mengembangkan aplikasi web untuk pemesanan, pemantauan inventaris, dan pendukung keputusan — mulai dari antarmuka responsif, logika aplikasi, hingga integrasi database.',
+        aboutTitle: 'Hai, Saya <em>Laila Hayati</em>',
+        aboutCopy: 'Junior Full-Stack Web Developer lulusan Teknik Informatika dari Politeknik Negeri Banjarmasin. Berpengalaman membangun aplikasi web untuk sistem pemesanan, pemantauan inventaris, dan pendukung keputusan, mencakup antarmuka responsif, logika aplikasi, hingga integrasi database.',
         location: 'Berbasis di Banjarmasin, Indonesia',
         available: 'Terbuka untuk peluang',
         aboutAside: 'Detail yang cermat.<br>Hasil yang berguna.<br>Kode yang andal.',
@@ -73,8 +71,6 @@ const copy = {
         selectedWork: 'KARYA PILIHAN',
         projectsTitle: 'Beberapa karya<br>yang dibuat <em>dengan cermat.</em>',
         projectsIntro: 'Sistem praktis yang dirancang mengikuti alur kerja nyata, dari pemesanan hingga inventaris dan pendukung keputusan.',
-        sewaType: 'PENGELOLAAN PEMESANAN & PENYEWAAN',
-        sewaDesc: 'Pemesanan studio dan penyewaan peralatan fotografi dalam satu sistem pengelolaan praktis.',
         rasType: 'PENDUKUNG KEPUTUSAN & PEMANTAUAN',
         rasDesc: 'Sistem pendukung keputusan dan pemantauan penerima manfaat yang dikembangkan sebagai proyek akademik kolaboratif.',
         atmType: 'PEMANTAUAN INVENTARIS',
@@ -97,10 +93,6 @@ const copy = {
 };
 
 const projects = {
-    sewapro: {
-        en: { title: 'SewaPro', subtitle: 'Studio Booking & Photography Equipment Rental System', body: 'A photography studio and equipment rental management system featuring double-booking prevention, a live 50% DP payment countdown timer, physical ID check-in/out verification, and automated delay tracking.', tags: ['Laravel', 'MySQL', 'Tailwind CSS', 'JavaScript'] },
-        id: { title: 'SewaPro', subtitle: 'Sistem Pemesanan Studio & Penyewaan Peralatan Fotografi', body: 'Aplikasi web manajemen sewa studio fotografi dan alat yang dilengkapi pencegahan double-booking, live countdown timer batas bayar DP 50%, operasional check-out/in verifikasi KTP fisik, serta pemantauan keterlambatan secara otomatis.', tags: ['Laravel', 'MySQL', 'Tailwind CSS', 'JavaScript'] }
-    },
     rastrada: {
         en: { title: 'SPK & Monitoring RASTRADA', subtitle: 'Decision Support & Beneficiary Monitoring System', body: 'A web-based decision support and monitoring system developed to support Rastrada beneficiary selection. The academic project uses TOPSIS to rank candidates and supports review, distribution monitoring, and reporting.', contribution: 'Developed collaboratively as an academic project. Individual contribution details are pending confirmation. Do not publish resident data.', tags: ['Laravel', 'MySQL', 'TOPSIS', 'Bootstrap'] },
         id: { title: 'SPK & Monitoring RASTRADA', subtitle: 'Sistem Pendukung Keputusan & Pemantauan Penerima Manfaat', body: 'Sistem berbasis web untuk mendukung pemilihan penerima Rastrada. Proyek akademik ini menggunakan TOPSIS untuk memberi peringkat kandidat serta mendukung peninjauan, pemantauan distribusi, dan pelaporan.', contribution: 'Dikembangkan secara kolaboratif sebagai proyek akademik. Rincian kontribusi individu menunggu konfirmasi. Data warga tidak boleh dipublikasikan.', tags: ['Laravel', 'MySQL', 'TOPSIS', 'Bootstrap'] }
@@ -117,7 +109,6 @@ const projects = {
 
 // GitHub repository for each project. Leave a value empty ('') to hide that project's GitHub button.
 const repoUrls = {
-    sewapro: 'https://github.com/lailahyt/sewapro-web-app',
     rastrada: 'https://github.com/lailahyt/Sistem-Pendukung-Keputusan-dan-Monitoring-Penerima-Rastrada-Menggunakan-TOPSIS',
     atm: 'https://github.com/lailahyt/Aplikasi-Monitoring-Stok-Sparepart-Berbasis-Web',
     booking: 'https://github.com/lailahyt/booking-gor'
@@ -125,8 +116,8 @@ const repoUrls = {
 
 // CV files: put both PDFs in assets/cv/ with exactly these names.
 const cvFiles = {
-    en: 'assets/cv/Laila-Hayati-CV-EN.pdf',
-    id: 'assets/cv/Laila-Hayati-CV-ID.pdf'
+    en: 'assets/cv/CV-Laila-Hayati-EN.pdf',
+    id: 'assets/cv/CV-Laila-Hayati-ID.pdf'
 };
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
