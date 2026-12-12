@@ -3,17 +3,18 @@
 ------------------------------------------------------------------ */
 const copy = {
     en: {
+        viewProjects: 'View Projects', bookingRole: 'Solo project', atmRole: 'Built on my own during my internship', rasRole: 'Final project, team of two', more: 'Show more projects', less: 'Show fewer',
         skip: 'Skip to content',
         navAbout: 'About',
         navProjects: 'Projects',
         navSkills: 'Skills',
         eyebrow: 'JUNIOR FULL-STACK WEB DEVELOPER',
-        aboutTitle: 'Hi, I’m <em>Laila Hayati</em>',
-        aboutCopy: 'Junior Full-Stack Web Developer and Informatics Engineering graduate from the State Polytechnic of Banjarmasin. Experienced in building web applications for booking systems, inventory monitoring, and decision support, covering responsive interfaces, application logic, and database integration.',
+        aboutTitle: 'Hi, I’m<br><em>Laila Hayati</em>',
+        aboutCopy: 'Informatics Engineering graduate from the State Polytechnic of Banjarmasin. I build web applications for bookings, inventory monitoring, and decision support with PHP, Laravel, and MySQL.',
         location: 'Based in Banjarmasin, Indonesia',
         available: 'Available for opportunities',
         aboutAside: 'Thoughtful details.<br>Useful outcomes.<br>Code that holds up.',
-        cvButton: 'Download CV',
+        cvButton: 'View CV',
         iconEmail: 'Send an email',
         iconGithub: 'Visit GitHub profile',
         iconLinkedin: 'Visit LinkedIn profile',
@@ -47,17 +48,18 @@ const copy = {
         backTop: 'Back to top'
     },
     id: {
+        viewProjects: 'Lihat Proyek', bookingRole: 'Dibuat sendiri', atmRole: 'Dibuat sendiri saat magang', rasRole: 'Tugas Akhir, berdua', more: 'Lihat proyek lainnya', less: 'Tampilkan lebih sedikit',
         skip: 'Lewati ke konten',
         navAbout: 'Tentang',
         navProjects: 'Proyek',
         navSkills: 'Keahlian',
         eyebrow: 'JUNIOR FULL-STACK WEB DEVELOPER',
-        aboutTitle: 'Hai, Saya <em>Laila Hayati</em>',
-        aboutCopy: 'Junior Full-Stack Web Developer lulusan Teknik Informatika dari Politeknik Negeri Banjarmasin. Berpengalaman membangun aplikasi web untuk sistem pemesanan, pemantauan inventaris, dan pendukung keputusan, mencakup antarmuka responsif, logika aplikasi, hingga integrasi database.',
+        aboutTitle: 'Hai, saya<br><em>Laila Hayati</em>',
+        aboutCopy: 'Lulusan Teknik Informatika Politeknik Negeri Banjarmasin. Saya membangun aplikasi web untuk pemesanan, pemantauan stok, dan pendukung keputusan dengan PHP, Laravel, dan MySQL.',
         location: 'Berbasis di Banjarmasin, Indonesia',
         available: 'Terbuka untuk peluang',
         aboutAside: 'Detail yang cermat.<br>Hasil yang berguna.<br>Kode yang andal.',
-        cvButton: 'Unduh CV',
+        cvButton: 'Lihat CV',
         iconEmail: 'Kirim email',
         iconGithub: 'Kunjungi profil GitHub',
         iconLinkedin: 'Kunjungi profil LinkedIn',
@@ -94,16 +96,16 @@ const copy = {
 
 const projects = {
     rastrada: {
-        en: { title: 'SPK & Monitoring RASTRADA', subtitle: 'Decision Support & Beneficiary Monitoring System', body: 'A web-based decision support and monitoring system developed to support Rastrada beneficiary selection. The academic project uses TOPSIS to rank candidates and supports review, distribution monitoring, and reporting.', contribution: 'Developed collaboratively as an academic project. Individual contribution details are pending confirmation. Do not publish resident data.', tags: ['Laravel', 'MySQL', 'TOPSIS', 'Bootstrap'] },
-        id: { title: 'SPK & Monitoring RASTRADA', subtitle: 'Sistem Pendukung Keputusan & Pemantauan Penerima Manfaat', body: 'Sistem berbasis web untuk mendukung pemilihan penerima Rastrada. Proyek akademik ini menggunakan TOPSIS untuk memberi peringkat kandidat serta mendukung peninjauan, pemantauan distribusi, dan pelaporan.', contribution: 'Dikembangkan secara kolaboratif sebagai proyek akademik. Rincian kontribusi individu menunggu konfirmasi. Data warga tidak boleh dipublikasikan.', tags: ['Laravel', 'MySQL', 'TOPSIS', 'Bootstrap'] }
+        en: { title: 'SPK & Monitoring RASTRADA', subtitle: 'Decision Support & Beneficiary Monitoring System', body: 'A web-based decision support and monitoring system developed to support Rastrada beneficiary selection, using Kelurahan Kandangan Barat as the case study. The academic project uses TOPSIS to rank candidates and supports review, distribution monitoring, and reporting.', contribution: 'My final project, built with a classmate. We took turns, so I worked on both the frontend and the backend.', tags: ['Laravel', 'MySQL', 'TOPSIS', 'Bootstrap'] },
+        id: { title: 'SPK & Monitoring RASTRADA', subtitle: 'Sistem Pendukung Keputusan & Pemantauan Penerima Manfaat', body: 'Sistem berbasis web untuk mendukung pemilihan penerima Rastrada, dengan studi kasus Kelurahan Kandangan Barat. Proyek akademik ini menggunakan TOPSIS untuk memberi peringkat kandidat serta mendukung peninjauan, pemantauan distribusi, dan pelaporan.', contribution: 'Tugas Akhir saya, dibuat berdua dengan teman sekelas. Kami bergantian, jadi saya mengerjakan frontend dan backend.', tags: ['Laravel', 'MySQL', 'TOPSIS', 'Bootstrap'] }
     },
     atm: {
-        en: { title: 'ATM Sparepart Monitoring', subtitle: 'Inventory Monitoring Application', body: 'An inventory monitoring web application developed during a web developer internship to support ATM spare-part stock monitoring.', contribution: 'Work described includes responsive frontend development, stock calculations, search and filtering, form validation, and PHP/MySQL integration. Company materials require approval before publication.', tags: ['PHP Native', 'MySQL', 'Bootstrap'] },
-        id: { title: 'ATM Sparepart Monitoring', subtitle: 'Aplikasi Pemantauan Inventaris', body: 'Aplikasi web pemantauan inventaris yang dikembangkan selama magang sebagai web developer untuk mendukung pemantauan stok suku cadang ATM.', contribution: 'Pekerjaan yang disebutkan mencakup pengembangan frontend responsif, perhitungan stok, pencarian dan penyaringan, validasi formulir, serta integrasi PHP/MySQL. Materi perusahaan perlu mendapat izin sebelum dipublikasikan.', tags: ['PHP Native', 'MySQL', 'Bootstrap'] }
+        en: { title: 'ATM Sparepart Monitoring', subtitle: 'Inventory Monitoring Application', body: 'An inventory monitoring web application developed during a web developer internship to support ATM spare-part stock monitoring.', contribution: 'I built this project on my own during my internship. My work included responsive frontend development, stock calculations, search and filtering, form validation, and PHP/MySQL integration.', tags: ['PHP Native', 'MySQL', 'Bootstrap'] },
+        id: { title: 'ATM Sparepart Monitoring', subtitle: 'Aplikasi Pemantauan Inventaris', body: 'Aplikasi web pemantauan inventaris yang dikembangkan selama magang sebagai web developer untuk mendukung pemantauan stok suku cadang ATM.', contribution: 'Proyek ini saya buat sendiri saat magang. Pekerjaan saya mencakup pengembangan frontend responsif, perhitungan stok, pencarian dan penyaringan, validasi formulir, serta integrasi PHP/MySQL.', tags: ['PHP Native', 'MySQL', 'Bootstrap'] }
     },
     booking: {
-        en: { title: 'Booking GOR', subtitle: 'Badminton Court Booking System', body: 'A web app for booking badminton courts by the hour. Customers check open time slots, book, and cancel before the deadline. Admins confirm bookings, add manual bookings that come in through WhatsApp, and view revenue reports with Excel and PDF export. The system blocks double bookings and automatically cancels bookings that are not confirmed in time.', tags: ['Laravel', 'MySQL', 'Bootstrap'] },
-        id: { title: 'Booking GOR', subtitle: 'Sistem Pemesanan Lapangan Bulutangkis', body: 'Aplikasi web untuk memesan lapangan bulutangkis per jam. Pelanggan bisa melihat jam kosong, memesan, dan membatalkan sebelum batas waktu. Admin mengonfirmasi booking, menambah booking manual dari WhatsApp, dan melihat laporan pendapatan dengan ekspor Excel dan PDF. Sistem mencegah pesanan ganda dan otomatis membatalkan booking yang tidak dikonfirmasi tepat waktu.', tags: ['Laravel', 'MySQL', 'Bootstrap'] }
+        en: { title: 'Booking GOR', subtitle: 'Badminton Court Booking System', body: 'A web app for booking badminton courts by the hour. Customers check open time slots, book, and cancel before the deadline. Admins confirm bookings, add manual bookings that come in through WhatsApp, and view revenue reports with Excel and PDF export. The system blocks double bookings and automatically cancels bookings that are not confirmed in time.', contribution: 'I built this project on my own.', tags: ['Laravel', 'MySQL', 'Bootstrap'] },
+        id: { title: 'Booking GOR', subtitle: 'Sistem Pemesanan Lapangan Bulutangkis', body: 'Aplikasi web untuk memesan lapangan bulutangkis per jam. Pelanggan bisa melihat jam kosong, memesan, dan membatalkan sebelum batas waktu. Admin mengonfirmasi booking, menambah booking manual dari WhatsApp, dan melihat laporan pendapatan dengan ekspor Excel dan PDF. Sistem mencegah pesanan ganda dan otomatis membatalkan booking yang tidak dikonfirmasi tepat waktu.', contribution: 'Proyek ini saya buat sendiri.', tags: ['Laravel', 'MySQL', 'Bootstrap'] }
     }
 };
 
@@ -116,8 +118,8 @@ const repoUrls = {
 
 // CV files: put both PDFs in assets/cv/ with exactly these names.
 const cvFiles = {
-    en: 'assets/cv/CV-Laila-Hayati-EN.pdf',
-    id: 'assets/cv/CV-Laila-Hayati-ID.pdf'
+    en: 'assets/cv/CV-LailaHayati-EN.pdf',
+    id: 'assets/cv/CV-LailaHayati-IN.pdf'
 };
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -165,12 +167,6 @@ function setLanguage(lang) {
     document.querySelectorAll('.repo-link').forEach(link => {
         const name = projects[link.dataset.repo][lang].title;
         link.setAttribute('aria-label', lang === 'en' ? `View ${name} source code on GitHub` : `Lihat kode sumber ${name} di GitHub`);
-    });
-    const projectList = document.querySelector('.project-list');
-    if (projectList) projectList.setAttribute('aria-label', lang === 'en' ? 'Projects' : 'Proyek');
-    document.querySelectorAll('.project-arrow').forEach(btn => {
-        const next = btn.dataset.dir === '1';
-        btn.setAttribute('aria-label', lang === 'en' ? (next ? 'Next project' : 'Previous project') : (next ? 'Proyek berikutnya' : 'Proyek sebelumnya'));
     });
 
     const cvLink = document.getElementById('cv-link');
@@ -241,6 +237,7 @@ function animateTitle() {
 document.querySelectorAll('.lang').forEach(button => button.addEventListener('click', () => {
     if (button.dataset.lang === language) return;
     setLanguage(button.dataset.lang);
+    updateMore();
     animateTitle();
 }));
 
@@ -298,7 +295,7 @@ function fillDialog(key) {
     if (!key) return;
     const item = projects[key][language];
     dialog.dataset.project = key;
-    dialog.querySelector('.dialog-index').textContent = `/ 0${Object.keys(projects).indexOf(key) + 1}`;
+
     dialog.querySelector('#dialog-title').textContent = item.title;
     dialog.querySelector('.dialog-subtitle').textContent = item.subtitle;
     dialog.querySelector('.dialog-body').textContent = item.body;
@@ -329,16 +326,7 @@ const revealObserver = new IntersectionObserver(entries => entries.forEach(entry
 }), { threshold: 0.12 });
 document.querySelectorAll('.reveal:not(.project)').forEach(el => revealObserver.observe(el));
 
-// Project cards sit in a horizontal scroller, so reveal them together once the list is on screen
-// (otherwise cards that are off to the side stay hidden and nothing hints that you can scroll).
-const projectListEl = document.querySelector('.project-list');
-if (projectListEl) {
-    new IntersectionObserver((entries, observer) => {
-        if (!entries.some(entry => entry.isIntersecting)) return;
-        projectListEl.querySelectorAll('.project').forEach(card => card.classList.add('visible'));
-        observer.disconnect();
-    }, { threshold: 0.12 }).observe(projectListEl);
-}
+document.querySelectorAll('.project').forEach(el => revealObserver.observe(el));
 
 /* ------------------------------------------------------------------
    Motion: gentle 3D tilt on project previews (mouse / trackpad only)
@@ -369,27 +357,16 @@ document.querySelectorAll('.repo-link').forEach(link => {
     link.hidden = false;
 });
 
-const projectList = document.querySelector('.project-list');
-const arrows = document.querySelectorAll('.project-arrow');
-
-function updateArrows() {
-    if (!projectList) return;
-    const max = projectList.scrollWidth - projectList.clientWidth - 2;
-    arrows.forEach(btn => {
-        btn.disabled = btn.dataset.dir === '-1' ? projectList.scrollLeft <= 2 : projectList.scrollLeft >= max;
-    });
+const moreBtn = document.querySelector('.more-projects');
+const extraCards = [...document.querySelectorAll('.project')].slice(3);
+let showAll = false;
+function updateMore() {
+    moreBtn.hidden = !extraCards.length;
+    extraCards.forEach(card => card.hidden = !showAll);
+    moreBtn.textContent = copy[language][showAll ? 'less' : 'more'];
+    moreBtn.setAttribute('aria-expanded', String(showAll));
 }
-
-if (projectList) {
-    arrows.forEach(btn => btn.addEventListener('click', () => {
-        const card = projectList.querySelector('.project');
-        const step = card ? card.getBoundingClientRect().width + parseFloat(getComputedStyle(projectList).columnGap || 0) : projectList.clientWidth * .8;
-        projectList.scrollBy({ left: Number(btn.dataset.dir) * step, behavior: reduceMotion ? 'auto' : 'smooth' });
-    }));
-    projectList.addEventListener('scroll', updateArrows, { passive: true });
-    window.addEventListener('resize', updateArrows);
-    updateArrows();
-}
+moreBtn.addEventListener('click', () => { showAll = !showAll; updateMore(); });
 
 /* ------------------------------------------------------------------
    Init
@@ -398,5 +375,6 @@ const yearNode = document.getElementById('copyright-year');
 if (yearNode) yearNode.textContent = new Date().getFullYear();
 
 setLanguage('en');
+updateMore();
 animateTitle();
 setActive('about');

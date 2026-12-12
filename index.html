@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
@@ -39,7 +39,6 @@
     <main id="main">
         <!-- ABOUT (also the hero) -->
         <section class="about-section" id="about" aria-labelledby="about-title">
-            <div class="atmosphere" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 
             <div class="about-inner">
                 <div class="about-main">
@@ -50,12 +49,13 @@
                         <span data-i18n="eyebrow">JUNIOR FULL-STACK WEB DEVELOPER</span>
                     </p> -->
 
-                    <h1 class="about-title hero-in" id="about-title" style="--i:1" data-i18n-html="aboutTitle">Hi <br>I’m <em>Laila</em></h1>
+                    <h1 class="about-title hero-in" id="about-title" style="--i:1" data-i18n-html="aboutTitle">Hi,
+                        I’m<br><em>Laila Hayati</em></h1>
+                    <p class="role-line hero-in" style="--i:2">Junior Full-Stack Web Developer</p>
 
-                    <p class="about-copy hero-in" style="--i:2" data-i18n="aboutCopy">Junior Full-Stack Web
-                        Developer and Informatics Engineering graduate from the State Polytechnic of Banjarmasin. I’ve
-                        worked on web applications for bookings, inventory monitoring, and decision support — building
-                        responsive interfaces, application logic, and database integrations.</p>
+                    <p class="about-copy hero-in" style="--i:2" data-i18n="aboutCopy">Informatics Engineering graduate
+                        from the State Polytechnic of Banjarmasin. I build web applications for bookings, inventory
+                        monitoring, and decision support with PHP, Laravel, and MySQL.</p>
 
                     <ul class="about-meta hero-in" style="--i:3">
                         <li><span class="location-pin" aria-hidden="true">⌖</span><span data-i18n="location">Based in
@@ -66,6 +66,7 @@
                     </ul>
 
                     <div class="about-actions hero-in" style="--i:4">
+                        <a class="button button-primary" href="#projects" data-i18n="viewProjects">View Projects</a>
                         <div class="social-icons">
                             <a class="icon-link" href="mailto:laihyt24@gmail.com" aria-label="Send an email"
                                 data-i18n-aria="iconEmail">
@@ -91,10 +92,10 @@
                                 </svg>
                             </a>
                         </div>
-                        <a class="button button-primary cv-button" id="cv-link" href="assets/cv/CV-Laila-Hayati-EN.pdf"
-                            download>
-                            <span data-i18n="cvButton">Download CV</span>
-                            <span class="arrow" aria-hidden="true">↓</span>
+                        <a class="button cv-button" id="cv-link" href="assets/cv/CV-LailaHayati-EN.pdf" target="_blank"
+                            rel="noopener">
+                            <span data-i18n="cvButton">View CV</span>
+                            <span class="arrow" aria-hidden="true">↗</span>
                         </a>
                     </div>
 
@@ -119,14 +120,7 @@
                             <img class="portrait-img" src="assets/images/laila-profile.webp" width="472" height="616"
                                 alt="Portrait of Laila Hayati" fetchpriority="high" decoding="async">
                         </div>
-                        <span class="float-chip chip-a" aria-hidden="true">Laravel</span>
-                        <span class="float-chip chip-b" aria-hidden="true">MySQL</span>
                     </figure>
-                    <div class="about-aside" aria-hidden="true">
-                        <span class="aside-rule"></span>
-                        <p data-i18n="aboutAside">Thoughtful details.<br>Useful outcomes.<br>Code that holds up.</p>
-                        <span class="aside-signature">L.H.</span>
-                    </div>
                 </aside>
             </div>
 
@@ -145,89 +139,88 @@
                 <p class="section-intro" data-i18n="projectsIntro">Practical systems shaped around real workflows, from
                     reservations to inventory and decision support.</p>
             </div>
-            <div class="project-scroller">
-                <div class="project-list" role="region" aria-label="Projects" tabindex="0">
-                    <article class="project reveal" data-project="rastrada">
-                        <button class="project-visual" data-open-project="rastrada"
-                            aria-label="Open RASTRADA case study"><img class="project-screenshot"
-                                src="assets/images/rastrada.png"
-                                alt="RASTRADA decision support and beneficiary monitoring interface" loading="lazy"
-                                decoding="async"></button>
-                        <div class="project-meta">
-                            <p class="project-type" data-i18n="rasType">DECISION SUPPORT &amp; MONITORING</p>
-                            <h3>SPK &amp; Monitoring<br>RASTRADA</h3>
-                            <p class="project-desc" data-i18n="rasDesc">A decision support and beneficiary monitoring
-                                system, developed as a collaborative academic project.</p>
-                        </div>
-                        <div class="project-tags" data-stagger>
-                            <span>Laravel</span><span>MySQL</span><span>TOPSIS</span><span>Bootstrap</span>
-                        </div>
-                        <div class="project-actions">
-                            <button class="text-link" data-open-project="rastrada"><span data-i18n="caseStudy">View case
-                                    study</span><span>↗</span></button>
-                            <a class="text-link repo-link" data-repo="rastrada" href="#" target="_blank"
-                                rel="noopener noreferrer" hidden><svg class="repo-icon" viewBox="0 0 16 16" width="14"
-                                    height="14" aria-hidden="true" focusable="false">
-                                    <path fill="currentColor"
-                                        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
-                                </svg><span data-i18n="repoLink">GitHub</span><span>↗</span></a>
-                        </div>
-                    </article>
-                    <article class="project reveal" data-project="atm">
-                        <button class="project-visual" data-open-project="atm"
-                            aria-label="Open ATM Sparepart Monitoring case study"><img class="project-screenshot"
-                                src="assets/images/sparepart.png" alt="ATM spare-part inventory monitoring interface"
-                                loading="lazy" decoding="async"></button>
-                        <div class="project-meta">
-                            <p class="project-type" data-i18n="atmType">INVENTORY MONITORING</p>
-                            <h3>ATM Sparepart<br>Monitoring</h3>
-                            <p class="project-desc" data-i18n="atmDesc">An inventory monitoring application developed
-                                during a web developer internship.</p>
-                        </div>
-                        <div class="project-tags" data-stagger><span>PHP
-                                Native</span><span>MySQL</span><span>Bootstrap</span></div>
-                        <div class="project-actions">
-                            <button class="text-link" data-open-project="atm"><span data-i18n="caseStudy">View case
-                                    study</span><span>↗</span></button>
-                            <a class="text-link repo-link" data-repo="atm" href="#" target="_blank"
-                                rel="noopener noreferrer" hidden><svg class="repo-icon" viewBox="0 0 16 16" width="14"
-                                    height="14" aria-hidden="true" focusable="false">
-                                    <path fill="currentColor"
-                                        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
-                                </svg><span data-i18n="repoLink">GitHub</span><span>↗</span></a>
-                        </div>
-                    </article>
-                    <article class="project reveal" data-project="booking">
-                        <button class="project-visual" data-open-project="booking"
-                            aria-label="Open Booking GOR case study"><img class="project-screenshot"
-                                src="assets/images/booking-gor.png" alt="Booking GOR badminton court booking interface"
-                                loading="lazy" decoding="async"></button>
-                        <div class="project-meta">
-                            <p class="project-type" data-i18n="bookingType">COURT BOOKING SYSTEM</p>
-                            <h3>Booking GOR</h3>
-                            <p class="project-desc" data-i18n="bookingDesc">A badminton court booking system with live
-                                availability, double-booking prevention, admin confirmation, and revenue reports.</p>
-                        </div>
-                        <div class="project-tags" data-stagger>
-                            <span>Laravel</span><span>MySQL</span><span>Bootstrap</span>
-                        </div>
-                        <div class="project-actions">
-                            <button class="text-link" data-open-project="booking"><span data-i18n="caseStudy">View case
-                                    study</span><span>↗</span></button>
-                            <a class="text-link repo-link" data-repo="booking" href="#" target="_blank"
-                                rel="noopener noreferrer" hidden><svg class="repo-icon" viewBox="0 0 16 16" width="14"
-                                    height="14" aria-hidden="true" focusable="false">
-                                    <path fill="currentColor"
-                                        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
-                                </svg><span data-i18n="repoLink">GitHub</span><span>↗</span></a>
-                        </div>
-                    </article>
-                </div>
-                <div class="project-nav">
-                    <button class="project-arrow" data-dir="-1" aria-label="Previous project" disabled>←</button>
-                    <button class="project-arrow" data-dir="1" aria-label="Next project">→</button>
-                </div>
+            <div class="project-grid" id="project-grid">
+                <article class="project reveal" data-project="booking">
+                    <button class="project-visual" data-open-project="booking"
+                        aria-label="Open Booking GOR case study"><img class="project-screenshot"
+                            src="assets/images/booking-gor.png" alt="Booking GOR badminton court booking interface"
+                            loading="lazy" decoding="async"></button>
+                    <div class="project-meta">
+                        <p class="project-role" data-i18n="bookingRole">Solo project</p>
+                        <p class="project-type" data-i18n="bookingType">COURT BOOKING SYSTEM</p>
+                        <h3>Booking GOR</h3>
+                        <p class="project-desc" data-i18n="bookingDesc">A badminton court booking system with live
+                            availability, double-booking prevention, admin confirmation, and revenue reports.</p>
+                    </div>
+                    <div class="project-tags" data-stagger>
+                        <span>Laravel</span><span>MySQL</span><span>Bootstrap</span>
+                    </div>
+                    <div class="project-actions">
+                        <button class="text-link" data-open-project="booking"><span data-i18n="caseStudy">View case
+                                study</span><span>↗</span></button>
+                        <a class="text-link repo-link" data-repo="booking" href="#" target="_blank"
+                            rel="noopener noreferrer" hidden><svg class="repo-icon" viewBox="0 0 16 16" width="14"
+                                height="14" aria-hidden="true" focusable="false">
+                                <path fill="currentColor"
+                                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
+                            </svg><span data-i18n="repoLink">GitHub</span><span>↗</span></a>
+                    </div>
+                </article>
+                <article class="project reveal" data-project="atm">
+                    <button class="project-visual" data-open-project="atm"
+                        aria-label="Open ATM Sparepart Monitoring case study"><img class="project-screenshot"
+                            src="assets/images/sparepart.png" alt="ATM spare-part inventory monitoring interface"
+                            loading="lazy" decoding="async"></button>
+                    <div class="project-meta">
+                        <p class="project-role" data-i18n="atmRole">Built on my own during my internship</p>
+                        <p class="project-type" data-i18n="atmType">INVENTORY MONITORING</p>
+                        <h3>ATM Sparepart<br>Monitoring</h3>
+                        <p class="project-desc" data-i18n="atmDesc">An inventory monitoring application developed
+                            during a web developer internship.</p>
+                    </div>
+                    <div class="project-tags" data-stagger><span>PHP
+                            Native</span><span>MySQL</span><span>Bootstrap</span></div>
+                    <div class="project-actions">
+                        <button class="text-link" data-open-project="atm"><span data-i18n="caseStudy">View case
+                                study</span><span>↗</span></button>
+                        <a class="text-link repo-link" data-repo="atm" href="#" target="_blank"
+                            rel="noopener noreferrer" hidden><svg class="repo-icon" viewBox="0 0 16 16" width="14"
+                                height="14" aria-hidden="true" focusable="false">
+                                <path fill="currentColor"
+                                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
+                            </svg><span data-i18n="repoLink">GitHub</span><span>↗</span></a>
+                    </div>
+                </article>
+                <article class="project reveal" data-project="rastrada">
+                    <button class="project-visual" data-open-project="rastrada"
+                        aria-label="Open RASTRADA case study"><img class="project-screenshot"
+                            src="assets/images/rastrada.png"
+                            alt="RASTRADA decision support and beneficiary monitoring interface" loading="lazy"
+                            decoding="async"></button>
+                    <div class="project-meta">
+                        <p class="project-role" data-i18n="rasRole">Final project, team of two</p>
+                        <p class="project-type" data-i18n="rasType">DECISION SUPPORT &amp; MONITORING</p>
+                        <h3>SPK &amp; Monitoring<br>RASTRADA</h3>
+                        <p class="project-desc" data-i18n="rasDesc">A decision support and beneficiary monitoring
+                            system, developed as a collaborative academic project.</p>
+                    </div>
+                    <div class="project-tags" data-stagger>
+                        <span>Laravel</span><span>MySQL</span><span>TOPSIS</span><span>Bootstrap</span>
+                    </div>
+                    <div class="project-actions">
+                        <button class="text-link" data-open-project="rastrada"><span data-i18n="caseStudy">View case
+                                study</span><span>↗</span></button>
+                        <a class="text-link repo-link" data-repo="rastrada" href="#" target="_blank"
+                            rel="noopener noreferrer" hidden><svg class="repo-icon" viewBox="0 0 16 16" width="14"
+                                height="14" aria-hidden="true" focusable="false">
+                                <path fill="currentColor"
+                                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
+                            </svg><span data-i18n="repoLink">GitHub</span><span>↗</span></a>
+                    </div>
+                </article>
             </div>
+            <button class="button more-projects" type="button" aria-expanded="false" aria-controls="project-grid"
+                hidden></button>
         </section>
 
         <!-- SKILLS -->
